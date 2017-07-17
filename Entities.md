@@ -15,7 +15,7 @@
 | 1  | adnow  | http://domain.com/bid  |   | true |
 
 
-### CAMPAIGN
+### Campaign
 
 | field | type | not null |
 |---|---|:---:|
