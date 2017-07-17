@@ -53,32 +53,34 @@
 
 | field | type | not null |
 |---|---|:---:|
-| id | String | * |
+| id | Int | * |
+| operator | String | * |
 
 
 ##### Example
 
-| id |
-|---|
-| = |
-| != |
-| > |
-| >= |
-| < |
-| <= |
+| id | name |
+|---|---|
+| id | = |
+| id | != |
+| id | > |
+| id | >= |
+| id | < |
+| id | <= |
 
 ### Targeting Field
 
 | field | type | not null |
 |---|---|:---:|
-| id | String | * |
+| id | Int | * |
+| name | String | * |
 
 ##### Example
 
-| id |
-|---|
-| country |
-| offer |
-| device |
-| os |
-| ... |
+| id | name
+|---|---|
+| id | country |
+| id | offer |
+| id | device |
+| id | os |
+| ... | ... |
