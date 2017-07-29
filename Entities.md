@@ -61,12 +61,8 @@
 
 | id | name |
 |---|---|
-| id | = |
-| id | != |
-| id | > |
-| id | >= |
-| id | < |
-| id | <= |
+| id | IN |
+| id | NOT IN |
 
 ### Targeting Field
 
